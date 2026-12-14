@@ -8,7 +8,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-self-upgrade?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.1.0-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.1.1-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>

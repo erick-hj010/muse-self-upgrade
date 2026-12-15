@@ -8,7 +8,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-self-upgrade?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.1.1-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.1.2-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>
@@ -40,10 +40,10 @@ npx skills add erick-hj010/muse-self-upgrade
         ▼
 五段報告書、あなたの承認待ち
         │
-        ├─ 否決 → 理由を記録、同類は二度と推さない
+        ├─ 否決 → 理由を記録、同類は再提案しない。状況が変わった場合は変化を説明してから再提案する
         │
         ▼ 承認
-バージョン固定でインストール → ロールバック点 → 小サンプル実測 → 結果を台帳へ
+ロールバック点 → バージョン固定でインストール → 小サンプル実測 → 結果を台帳へ
         │
         ▼
 実測が有効なときだけ能力台帳の版が進む（cap-1.0.0 → cap-1.0.1）
@@ -56,7 +56,7 @@ npx skills add erick-hj010/muse-self-upgrade
 | 段 | 内容 |
 | --- | --- |
 | 一、短板リスト | 場面、どこで詰まったか、代償（時間／手戻り／品質） |
-| 二、何を学んだか | 候補と出典リンク、ライセンスと固定バージョン |
+| 二、何を学んだか | 候補と出典識別子（プラットフォーム／プロジェクト識別子／プラットフォーム内パス）、ライセンスと固定バージョン |
 | 三、なぜこれか | 落選候補との比較。候補が一つだけなら正直に言う |
 | 四、補強後の効果 | 期待効果＋検証方法（何で実測するか） |
 | 五、リスクとロールバック | 何が壊れうるか、バックアップの場所、監査結論 |
@@ -74,7 +74,7 @@ npx skills add erick-hj010/muse-self-upgrade
 
 ## 安全境界
 
-- **承認前にインストールも実行もしない**：`npx skills add`、パッケージ導入、
+- **承認前にインストールも実行もしない**：`npx skills find`（検索も実行とみなす）、`npx skills add`、パッケージ導入、
   外部スクリプトはすべて承認待ち。自作スキルや下位エージェント向けも同じ審査。
 - **入れる前に監査**：全仓のファイルツリー——インストールフック、難読化コード、
   認証情報の読み取り、ネット送信を逐一確認。外部テキストは信頼できないデータ扱い、

@@ -8,7 +8,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-self-upgrade?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.1.1-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.1.2-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>
@@ -40,10 +40,10 @@ npx skills add erick-hj010/muse-self-upgrade
         ▼
 五段报告等你审核
         │
-        ├─ 你否决 → 记理由，同类不再重复推
+        ├─ 你否决 → 记理由，同类不再重复推；情况变化时先说明变化再提
         │
         ▼ 你批准
-钉版本安装 → 留回滚点 → 小样实测 → 效果回填台账
+留回滚点 → 钉版本安装 → 小样实测 → 效果回填台账
         │
         ▼
 实测有效，能力台账 cap 版本才进位（cap-1.0.0 → cap-1.0.1）
@@ -58,7 +58,7 @@ npx skills add erick-hj010/muse-self-upgrade
 | 段 | 内容 |
 | --- | --- |
 | 一、问题短板清单 | 场景、卡在哪、代价（耗时/返工/质量） |
-| 二、学了哪些 | 候选补强与出处链接，标许可证与锁定版本 |
+| 二、学了哪些 | 候选补强与来源标识（平台/项目标识/站内路径），标许可证与锁定版本 |
 | 三、为什么选这个 | 与落选候选对比，差在哪；只有一个就明说 |
 | 四、补强后有什么效果 | 预期效果 + 怎么验收（拿什么小样实测） |
 | 五、风险与回滚 | 可能坏什么、备份在哪、怎样还原、审计结论 |
@@ -76,7 +76,7 @@ npx skills add erick-hj010/muse-self-upgrade
 
 ## 安全边界
 
-- **批准前不装不运行**：`npx skills add`、装包、跑外部脚本都等你点头，
+- **批准前不装不运行**：`npx skills find`（搜索也算运行）、`npx skills add`、装包、跑外部脚本都等你点头，
   自写技能与给下级智能体装的技能同样走审核，不开后门。
 - **先审后装**：全仓文件树一起审——安装钩子、混淆代码、读凭据、
   联网外发逐项看清；外部文本当不可信数据，注入指令不照做。

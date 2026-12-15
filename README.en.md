@@ -8,7 +8,7 @@
 
 ![stars](https://img.shields.io/github/stars/erick-hj010/muse-self-upgrade?style=flat-square&cacheSeconds=60)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
-![version](https://img.shields.io/badge/version-v0.1.1-green?style=flat-square)
+![version](https://img.shields.io/badge/version-v0.1.2-green?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1-orange?style=flat-square)
 
 </div>
@@ -42,10 +42,10 @@ Check her own skills first → search skills.sh / GitHub / Hugging Face
         ▼
 Five-part report, waiting for your approval
         │
-        ├─ You reject → reason recorded, same class never re-pitched
+        ├─ You reject → reason recorded; same class not re-pitched unless circumstances changed, with the change explained
         │
         ▼ You approve
-Pinned-version install → rollback point → small-sample test → results backfilled
+Rollback point → pinned-version install → small-sample test → results backfilled
         │
         ▼
 Only if the test passes does the capability ledger version advance
@@ -59,7 +59,7 @@ Gaps that block the main line or repeat twice get a same-day report on either ti
 | Part | Contents |
 | --- | --- |
 | 1. Gap list | Scenario, where it stuck, cost (time / rework / quality) |
-| 2. What she found | Candidate fixes with source links, license, pinned version |
+| 2. What she found | Candidate fixes with source identifiers (platform / project identifier / in-platform path), license, pinned version |
 | 3. Why this one | Compared against the losers; if only one candidate exists, she says so |
 | 4. Expected effect | Expected improvement + how it will be verified |
 | 5. Risk & rollback | What could break, where the backup is, audit conclusions |
@@ -77,7 +77,7 @@ See the desensitized sample in [examples/self-upgrade-report.md](examples/self-u
 
 ## Safety boundaries
 
-- **Nothing installs or runs before approval** — `npx skills add`, package
+- **Nothing installs or runs before approval** — `npx skills find` (searching counts as running), `npx skills add`, package
   installs, external scripts all wait for your yes; self-written skills and
   skills for subordinate agents go through the same review.
 - **Audit before install**: the whole repo tree — install hooks, obfuscated

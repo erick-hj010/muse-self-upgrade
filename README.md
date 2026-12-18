@@ -94,6 +94,11 @@ npx skills add erick-hj010/muse-self-upgrade
 本仓给只想要自升级的人，或给其他支持技能的智能体用——
 把「Muse」换成你智能体的名字，机制不变（其他智能体未实测，方法可迁移）。
 
+与其他补强仓并用时，记忆分层、触发召回和预算交给
+[`muse-memory-system`](https://github.com/erick-hj010/muse-memory-system)，技能准入、路由和退休交给
+[`skill-vault`](https://github.com/erick-hj010/skill-vault)。本仓只负责能力缺口、候选审计、
+主人审批和升级验收；一次性事实写入记忆，不在本仓建立技能条目。
+
 ## 仓库结构
 
 ```text
